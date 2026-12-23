@@ -3,9 +3,9 @@ body {
 
 }
 
-h1 {
+a:hover {
     color: red;
-
+    background-color: black;
 }
 
 p {
@@ -14,4 +14,21 @@ p {
 
 img {
     width: 200px;
+}
+
+@keyframes mudar-cor {
+    0% {
+        color: red;
+        font-size: 40px;
+    }
+
+    50% {
+        color: blue;
+        font-size: 20px;
+    }
+
+    100% {
+        color: red;
+        font-size: 40px;
+    }
 }
